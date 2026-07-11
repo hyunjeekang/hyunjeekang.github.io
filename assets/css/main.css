@@ -9,7 +9,7 @@
   --line-strong: #d1d5db;
   --link: #374151;
   --link-hover: #111827;
-  --code-bg: #f8fafc;
+  --code-bg: #f7f7f6;
   --tag-text: #7aa8bd;
   --tag-border: #eef2f7;
 }
@@ -114,7 +114,7 @@ code {
   padding: 0.2em 0.4em;
   border-radius: 3px;
   background: var(--code-bg);
-  color: #9f2f45;
+  color: #3f3f3f;
   font-size: 85%;
 }
 
@@ -149,9 +149,9 @@ pre code {
 .post-content div.highlighter-rouge div.highlight {
   overflow: hidden;
   margin: 0;
-  border: 1px solid #dbe3ec;
+  border: 1px solid #e3e3e0;
   border-radius: 6px;
-  background: #f8fafc;
+  background: var(--code-bg);
 }
 
 .post-content div.highlighter-rouge pre {
@@ -159,7 +159,7 @@ pre code {
   padding: 1.85rem 1rem 1rem;
   border-radius: 0;
   background: transparent;
-  color: #1f2937;
+  color: #333333;
 }
 
 .post-content div.highlighter-rouge code {
@@ -175,12 +175,12 @@ pre code {
   right: 0.7rem;
   z-index: 1;
   padding: 0.08rem 0.45rem;
-  border: 1px solid #dbe3ec;
+  border: 1px solid #e0e0dd;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.78);
-  color: #475569;
+  background: rgba(255, 255, 255, 0.82);
+  color: #686866;
   font-size: 0.62rem;
-  font-weight: 800;
+  font-weight: 600;
   line-height: 1.35;
   letter-spacing: 0;
   text-transform: uppercase;
@@ -215,6 +215,10 @@ pre code {
   content: "jsp";
 }
 
+.post-content div.language-mermaid.highlighter-rouge::before {
+  content: "mermaid";
+}
+
 .post-content div.language-plaintext.highlighter-rouge::before {
   content: "text";
 }
@@ -245,6 +249,30 @@ pre code {
 .post-content div.language-yaml.highlighter-rouge::before,
 .post-content div.language-yml.highlighter-rouge::before {
   content: "yaml";
+}
+
+.mermaid-diagram {
+  overflow-x: auto;
+  margin: 1.35rem 0;
+  padding: 1rem;
+  border: 1px solid #e3e3e0;
+  border-radius: 6px;
+  background: var(--code-bg);
+}
+
+.mermaid-diagram svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+.mermaid-diagram pre.mermaid {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  color: #333333;
+  white-space: pre;
 }
 
 blockquote {

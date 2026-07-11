@@ -1,5 +1,5 @@
 .highlight {
-  color: #1f2937;
+  color: #333333;
 }
 
 .highlight .c,
@@ -7,7 +7,7 @@
 .highlight .cm,
 .highlight .c1,
 .highlight .cs {
-  color: #64748b;
+  color: #777777;
   font-style: italic;
 }
 
@@ -18,8 +18,8 @@
 .highlight .kp,
 .highlight .kr,
 .highlight .kt {
-  color: #7c3aed;
-  font-weight: 700;
+  color: #4d4d4d;
+  font-weight: 500;
 }
 
 .highlight .s,
@@ -36,7 +36,7 @@
 .highlight .sr,
 .highlight .s1,
 .highlight .ss {
-  color: #047857;
+  color: #626262;
 }
 
 .highlight .m,
@@ -46,30 +46,30 @@
 .highlight .mi,
 .highlight .il,
 .highlight .mo {
-  color: #b45309;
+  color: #585858;
 }
 
 .highlight .nc,
 .highlight .nn {
-  color: #1d4ed8;
-  font-weight: 700;
+  color: #3f3f3f;
+  font-weight: 500;
 }
 
 .highlight .nf,
 .highlight .fm {
-  color: #2563eb;
-  font-weight: 700;
+  color: #474747;
+  font-weight: 500;
 }
 
 .highlight .na,
 .highlight .nd,
 .highlight .nl {
-  color: #9333ea;
+  color: #555555;
 }
 
 .highlight .nt {
-  color: #0369a1;
-  font-weight: 700;
+  color: #444444;
+  font-weight: 500;
 }
 
 .highlight .nb,
@@ -77,26 +77,26 @@
 .highlight .vc,
 .highlight .vg,
 .highlight .vi {
-  color: #be123c;
+  color: #505050;
 }
 
 .highlight .o,
 .highlight .ow {
-  color: #334155;
-  font-weight: 700;
+  color: #555555;
+  font-weight: 500;
 }
 
 .highlight .gd {
-  color: #b91c1c;
-  background: #fee2e2;
+  color: #4a4a4a;
+  background: #ececea;
 }
 
 .highlight .gi {
-  color: #047857;
-  background: #dcfce7;
+  color: #3f3f3f;
+  background: #eeeeec;
 }
 
 .highlight .err {
-  color: #b91c1c;
-  background: #fee2e2;
+  color: #2f2f2f;
+  background: #e8e8e5;
 }
