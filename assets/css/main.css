@@ -141,6 +141,112 @@ pre code {
   font-size: 100%;
 }
 
+.post-content div.highlighter-rouge {
+  position: relative;
+  margin: 1.25rem 0;
+}
+
+.post-content div.highlighter-rouge div.highlight {
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid #dbe3ec;
+  border-radius: 6px;
+  background: #f8fafc;
+}
+
+.post-content div.highlighter-rouge pre {
+  margin: 0;
+  padding: 1.85rem 1rem 1rem;
+  border-radius: 0;
+  background: transparent;
+  color: #1f2937;
+}
+
+.post-content div.highlighter-rouge code {
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 100%;
+}
+
+.post-content div.highlighter-rouge::before {
+  position: absolute;
+  top: 0.45rem;
+  right: 0.7rem;
+  z-index: 1;
+  padding: 0.08rem 0.45rem;
+  border: 1px solid #dbe3ec;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.78);
+  color: #475569;
+  font-size: 0.62rem;
+  font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.post-content div.language-bash.highlighter-rouge::before {
+  content: "bash";
+}
+
+.post-content div.language-css.highlighter-rouge::before {
+  content: "css";
+}
+
+.post-content div.language-html.highlighter-rouge::before {
+  content: "html";
+}
+
+.post-content div.language-java.highlighter-rouge::before {
+  content: "java";
+}
+
+.post-content div.language-javascript.highlighter-rouge::before,
+.post-content div.language-js.highlighter-rouge::before {
+  content: "javascript";
+}
+
+.post-content div.language-json.highlighter-rouge::before {
+  content: "json";
+}
+
+.post-content div.language-jsp.highlighter-rouge::before {
+  content: "jsp";
+}
+
+.post-content div.language-plaintext.highlighter-rouge::before {
+  content: "text";
+}
+
+.post-content div.language-properties.highlighter-rouge::before {
+  content: "properties";
+}
+
+.post-content div.language-python.highlighter-rouge::before,
+.post-content div.language-py.highlighter-rouge::before {
+  content: "python";
+}
+
+.post-content div.language-shell.highlighter-rouge::before,
+.post-content div.language-sh.highlighter-rouge::before,
+.post-content div.language-zsh.highlighter-rouge::before {
+  content: "shell";
+}
+
+.post-content div.language-sql.highlighter-rouge::before {
+  content: "sql";
+}
+
+.post-content div.language-xml.highlighter-rouge::before {
+  content: "xml";
+}
+
+.post-content div.language-yaml.highlighter-rouge::before,
+.post-content div.language-yml.highlighter-rouge::before {
+  content: "yaml";
+}
+
 blockquote {
   margin: 0.8rem 0;
   padding: 0.5rem 1rem;

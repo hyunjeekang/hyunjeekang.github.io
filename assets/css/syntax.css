@@ -1,0 +1,102 @@
+.highlight {
+  color: #1f2937;
+}
+
+.highlight .c,
+.highlight .cd,
+.highlight .cm,
+.highlight .c1,
+.highlight .cs {
+  color: #64748b;
+  font-style: italic;
+}
+
+.highlight .k,
+.highlight .kc,
+.highlight .kd,
+.highlight .kn,
+.highlight .kp,
+.highlight .kr,
+.highlight .kt {
+  color: #7c3aed;
+  font-weight: 700;
+}
+
+.highlight .s,
+.highlight .sa,
+.highlight .sb,
+.highlight .sc,
+.highlight .dl,
+.highlight .sd,
+.highlight .s2,
+.highlight .se,
+.highlight .sh,
+.highlight .si,
+.highlight .sx,
+.highlight .sr,
+.highlight .s1,
+.highlight .ss {
+  color: #047857;
+}
+
+.highlight .m,
+.highlight .mb,
+.highlight .mf,
+.highlight .mh,
+.highlight .mi,
+.highlight .il,
+.highlight .mo {
+  color: #b45309;
+}
+
+.highlight .nc,
+.highlight .nn {
+  color: #1d4ed8;
+  font-weight: 700;
+}
+
+.highlight .nf,
+.highlight .fm {
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.highlight .na,
+.highlight .nd,
+.highlight .nl {
+  color: #9333ea;
+}
+
+.highlight .nt {
+  color: #0369a1;
+  font-weight: 700;
+}
+
+.highlight .nb,
+.highlight .bp,
+.highlight .vc,
+.highlight .vg,
+.highlight .vi {
+  color: #be123c;
+}
+
+.highlight .o,
+.highlight .ow {
+  color: #334155;
+  font-weight: 700;
+}
+
+.highlight .gd {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.highlight .gi {
+  color: #047857;
+  background: #dcfce7;
+}
+
+.highlight .err {
+  color: #b91c1c;
+  background: #fee2e2;
+}
