@@ -326,6 +326,20 @@ blockquote {
   margin-bottom: 2rem;
 }
 
+.parent-link {
+  display: inline-block;
+  margin-bottom: 1.4rem;
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-weight: 500;
+}
+
+.parent-link:hover,
+.parent-link:focus {
+  color: var(--text);
+  text-decoration: none;
+}
+
 .post-header .eyebrow {
   margin: 0 0 0.25rem;
   color: var(--muted);
