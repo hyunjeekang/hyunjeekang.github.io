@@ -521,12 +521,18 @@ blockquote {
 .post-content th,
 .post-content td {
   padding: 0.55rem 0.65rem;
-  border: 1px solid var(--line);
+  border: 1px solid #d8d8d4;
   vertical-align: top;
 }
 
 .post-content th {
-  background: #eef3f8;
+  background: #f3f3f1;
+  color: #343434;
+  font-weight: 600;
+}
+
+.post-content tbody tr:nth-child(even) {
+  background: #fbfbfa;
 }
 
 .tag-grid {

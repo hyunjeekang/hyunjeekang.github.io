@@ -1,5 +1,9 @@
 .highlight {
-  color: #333333;
+  color: #2f2f2f;
+}
+
+.highlight .p {
+  color: #747471;
 }
 
 .highlight .c,
@@ -7,7 +11,7 @@
 .highlight .cm,
 .highlight .c1,
 .highlight .cs {
-  color: #777777;
+  color: #8a8a86;
   font-style: italic;
 }
 
@@ -18,8 +22,8 @@
 .highlight .kp,
 .highlight .kr,
 .highlight .kt {
-  color: #4d4d4d;
-  font-weight: 500;
+  color: #242424;
+  font-weight: 600;
 }
 
 .highlight .s,
@@ -36,7 +40,7 @@
 .highlight .sr,
 .highlight .s1,
 .highlight .ss {
-  color: #626262;
+  color: #5f5f5c;
 }
 
 .highlight .m,
@@ -46,30 +50,32 @@
 .highlight .mi,
 .highlight .il,
 .highlight .mo {
-  color: #585858;
+  color: #4b4b49;
+  font-weight: 500;
 }
 
 .highlight .nc,
 .highlight .nn {
-  color: #3f3f3f;
-  font-weight: 500;
+  color: #262626;
+  font-weight: 600;
 }
 
 .highlight .nf,
 .highlight .fm {
-  color: #474747;
-  font-weight: 500;
+  color: #303030;
+  font-weight: 600;
 }
 
 .highlight .na,
 .highlight .nd,
 .highlight .nl {
-  color: #555555;
+  color: #4c4c49;
+  font-weight: 500;
 }
 
 .highlight .nt {
-  color: #444444;
-  font-weight: 500;
+  color: #2b2b2b;
+  font-weight: 600;
 }
 
 .highlight .nb,
@@ -77,12 +83,13 @@
 .highlight .vc,
 .highlight .vg,
 .highlight .vi {
-  color: #505050;
+  color: #3f3f3d;
+  font-weight: 500;
 }
 
 .highlight .o,
 .highlight .ow {
-  color: #555555;
+  color: #333333;
   font-weight: 500;
 }
 
