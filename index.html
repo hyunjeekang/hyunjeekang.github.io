@@ -1,0 +1,16 @@
+---
+layout: default
+title: Home
+---
+
+{% assign recent_posts = site.posts | sort: "date" | reverse %}
+
+<section class="home-hero">
+  <h1>Latest Posts</h1>
+</section>
+
+<section class="posts" aria-label="Recent posts">
+  {% for post in recent_posts limit: 12 %}
+    {% include post_row.html post=post %}
+  {% endfor %}
+</section>

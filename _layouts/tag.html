@@ -1,0 +1,15 @@
+---
+layout: default
+---
+
+{% assign tagged_posts = site.posts | where_exp: "post", "post.tags contains page.tag" %}
+
+<section class="page-heading">
+  <h1>#{{ page.tag }}</h1>
+</section>
+
+<section class="post-list" aria-label="{{ page.tag }} posts">
+  {% for post in tagged_posts %}
+    {% include post_row.html post=post %}
+  {% endfor %}
+</section>

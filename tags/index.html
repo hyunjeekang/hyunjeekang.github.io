@@ -1,0 +1,17 @@
+---
+layout: default
+title: Tags
+---
+
+<section class="tags-page" aria-label="All tags">
+  <h1>Tags</h1>
+  {% assign sorted_tags = site.tags | sort %}
+  <div class="tag-cloud">
+    {% for tag in sorted_tags %}
+      <a class="tag-pill" href="{{ '/tags/' | append: tag[0] | append: '/' | relative_url }}">
+        <span>#{{ tag[0] }}</span>
+        <small>{{ tag[1].size }}</small>
+      </a>
+    {% endfor %}
+  </div>
+</section>

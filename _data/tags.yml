@@ -1,0 +1,30 @@
+- slug: algorithm
+  name: Algorithm
+  description: "알고리즘 개념과 풀이 기록"
+- slug: algorithm-solution
+  name: Algorithm Solution
+  description: "문제 풀이와 접근 과정"
+- slug: retrospective
+  name: Retrospective
+  description: "개발 회고와 배운 점"
+- slug: project
+  name: Project
+  description: "프로젝트 구현 기록"
+- slug: backend
+  name: Backend
+  description: "서버와 웹 백엔드"
+- slug: java
+  name: Java
+  description: "Java 언어와 JVM"
+- slug: spring
+  name: Spring
+  description: "Spring 생태계"
+- slug: ai
+  name: AI
+  description: "AI와 머신러닝"
+- slug: db
+  name: DB
+  description: "데이터베이스"
+- slug: web-backend
+  name: Web Backend
+  description: "Servlet, JSP, MVC"

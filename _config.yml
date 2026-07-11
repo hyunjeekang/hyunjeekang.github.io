@@ -1,0 +1,33 @@
+title: "hyunjee.log"
+description: "기술 노트, 알고리즘 풀이, 프로젝트 로그, 회고."
+url: "https://hyunjeekang.github.io"
+baseurl: ""
+lang: "ko-KR"
+timezone: "Asia/Seoul"
+permalink: /blog/:title/
+
+markdown: kramdown
+highlighter: rouge
+
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - scripts
+  - vendor
